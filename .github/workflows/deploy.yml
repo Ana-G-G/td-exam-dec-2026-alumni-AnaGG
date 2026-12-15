@@ -26,7 +26,7 @@ jobs:
     - name: Get GKE credentials
       env:
         CLOUDSDK_CONTAINER_USE_APPLICATION_DEFAULT_CREDENTIALS: true
-      run: gcloud container clusters get-credentials "$GKE_CLUSTER" --zone "$GKE_ZONE" --project "$GCP_PROJECT_ID"
+      run: gcloud container clusters get-credentials "$GKE_CLUSTER" --zone "$GKE_ZONE" --project "$PROJECT_ID"
 
     - name: Configure Docker
       run: gcloud auth configure-docker gcr.io
